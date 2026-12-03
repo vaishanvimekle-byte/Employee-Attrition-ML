@@ -1,6 +1,3 @@
-Yes buddy ❤️ Here is the **final version I recommend**. It is detailed enough for a college project and GitHub portfolio, but not unnecessarily huge.
-
-Replace everything inside your current `README.md` with this:
 
 ````markdown
 # 🧑‍💼 Employee Attrition Prediction Using Machine Learning
